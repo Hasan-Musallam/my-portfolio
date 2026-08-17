@@ -1,0 +1,8 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'>
+  <rect width='100' height='100' rx='15' fill='#1a1a2e'/>
+  <g transform='translate(12,20)'>
+    <ellipse cx='38' cy='20' rx='35' ry='18' fill='#777BB3'/>
+    <text x='38' y='26' text-anchor='middle' fill='white' font-family='Arial' font-size='16' font-weight='bold'>PHP</text>
+  </g>
+  <text x='50' y='88' text-anchor='middle' fill='#777BB3' font-family='Arial' font-size='12' font-weight='bold'>PHP</text>
+</svg>

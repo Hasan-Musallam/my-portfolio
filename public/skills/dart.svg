@@ -1,0 +1,9 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'>
+  <rect width='100' height='100' rx='15' fill='#1a1a2e'/>
+  <g transform='translate(22,15) scale(0.55)'>
+    <path d='M25,10 L75,10 L100,35 L100,75 L75,100 L25,100 L0,75 L0,35 Z' fill='#0175C2'/>
+    <path d='M25,10 L75,10 L100,35 L50,50 L0,35 Z' fill='#13B9FD' opacity='0.6'/>
+    <path d='M100,35 L100,75 L50,50 Z' fill='#0175C2' opacity='0.8'/>
+  </g>
+  <text x='50' y='90' text-anchor='middle' fill='#0175C2' font-family='Arial' font-size='12' font-weight='bold'>Dart</text>
+</svg>

@@ -1,0 +1,8 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'>
+  <rect width='100' height='100' rx='15' fill='#1a1a2e'/>
+  <g transform='translate(15,15)'>
+    <rect x='5' y='5' width='60' height='45' rx='8' fill='#512BD4'/>
+    <text x='35' y='35' text-anchor='middle' fill='white' font-family='Arial' font-size='16' font-weight='bold'>.NET</text>
+  </g>
+  <text x='50' y='88' text-anchor='middle' fill='#512BD4' font-family='Arial' font-size='11' font-weight='bold'>ASP.NET</text>
+</svg>
