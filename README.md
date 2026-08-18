@@ -134,8 +134,11 @@ Useful resources and dependencies used in this portfolio.
 - [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): 19.2.4
 - [autoprefixer](https://www.npmjs.com/package/autoprefixer): ^10.5.4
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
+- [eslint](https://www.npmjs.com/package/eslint): ^10.8.1
+- [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.3.0
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^13.0.0
 - [next](https://www.npmjs.com/package/next): 16.2.12
+- [postcss](https://www.npmjs.com/package/postcss): ^8
 - [react](https://www.npmjs.com/package/react): 19.2.8
 - [react-dom](https://www.npmjs.com/package/react-dom): 19.2.8
 - [react-icons](https://www.npmjs.com/package/react-icons): ^5.7.0
