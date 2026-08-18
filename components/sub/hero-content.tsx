@@ -63,9 +63,9 @@ export const HeroContent = () => {
         className="w-full h-full flex justify-center items-center"
       >
         <Image
-          src="/hero-bg.svg"
+          src="/hero-bg1.png"
           alt="work icons"
-          height={650}
+          height={550}
           width={650}
           draggable={false}
           className="select-none"
